@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ellmos-ai/clip-storyboard-director/actions/workflows/ci.yml"><img src="https://github.com/ellmos-ai/clip-storyboard-director/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/open201miles/clip-storyboard-director/actions/workflows/ci.yml"><img src="https://github.com/open201miles/clip-storyboard-director/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="#17-development-verification--quality-gates"><img src="https://img.shields.io/badge/pytest-passing-brightgreen" alt="Tests"></a>
   <a href="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue"><img src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue" alt="Python"></a>
   <a href="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="Platform"></a>
@@ -32,7 +32,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
   <a href="https://github.com/ellmos-ai"><img src="https://img.shields.io/badge/ecosystem-ellmos--ai-purple.svg" alt="Ecosystem"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/umbrella-open--bricks-blueviolet.svg" alt="Umbrella"></a>
-  <a href="https://github.com/ellmos-ai/clip-storyboard-director/releases"><img src="https://img.shields.io/badge/version-0.1.6-blue.svg" alt="Version 0.1.6"></a>
+  <a href="https://github.com/open201miles/clip-storyboard-director/releases"><img src="https://img.shields.io/badge/version-0.1.6-blue.svg" alt="Version 0.1.6"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/llms.txt-Discovery%20Context-informational" alt="llms.txt"></a>
   <a href="MARKETING-LOG.txt"><img src="https://img.shields.io/badge/last%20checked-2026--10--30-informational" alt="Last Checked"></a>
 </p>
@@ -418,13 +418,13 @@ The table below benchmarks `clip-storyboard-director` across 10 architectural an
 
 | Repository | Domain & Focus | Relationship to Director |
 | :--- | :--- | :--- |
-| [ai-media-editor](https://github.com/ellmos-ai/ai-media-editor) | Post-Production & Timeline Editor | **Cutter Partner**: Receives assembled cuts for non-linear finishing. |
-| [ellmos-voice-io](https://github.com/ellmos-ai/ellmos-voice-io) | Speech Synthesis & Audio I/O | Provides advanced voice models and multi-character audio staging. |
-| [system-auditor](https://github.com/ellmos-ai/system-auditor) | Multi-Host Audit Engine | Validates code quality, lock governance, and metadata parity. |
-| [system-explorer](https://github.com/ellmos-ai/system-explorer) | Local Environment Introspection | Inspects hardware encoders (NVENC/VAAPI) and local codecs. |
-| [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Governance & Capability Control | Enforces agent permissions and tool routing. |
+| [ai-media-editor](https://github.com/open201miles/ai-media-editor) | Post-Production & Timeline Editor | **Cutter Partner**: Receives assembled cuts for non-linear finishing. |
+| [ellmos-voice-io](https://github.com/open201miles/201miles-voice-io) | Speech Synthesis & Audio I/O | Provides advanced voice models and multi-character audio staging. |
+| [system-auditor](https://github.com/open201miles/system-auditor) | Multi-Host Audit Engine | Validates code quality, lock governance, and metadata parity. |
+| [system-explorer](https://github.com/open201miles/system-explorer) | Local Environment Introspection | Inspects hardware encoders (NVENC/VAAPI) and local codecs. |
+| [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Governance & Capability Control | Enforces agent permissions and tool routing. |
 | [ellmos-delegation-authority](https://github.com/ellmos-ai/ellmos-delegation-authority) | Autonomous Task Delegation | Orchestrates autonomous multi-shot production runs. |
-| [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | Zero-Conflict Database Sync | Synchronizes storyboard state across distributed hosts. |
+| [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | Zero-Conflict Database Sync | Synchronizes storyboard state across distributed hosts. |
 | [memoryhooker-provenance](https://github.com/ellmos-ai/memoryhooker-provenance) | Context Hooking & Memory | Preserves narrative decisions across long-form video projects. |
 | [workflowhooker-provenance](https://github.com/ellmos-ai/workflowhooker-provenance) | Workflow Tracking & Audit Trails | Captures prompt lineage, take variations, and model versions. |
 | [automation-master](https://github.com/ellmos-ai/automation-master) | Enterprise Workflow Automation | Schedules background rendering and automated asset ingestion. |
@@ -452,7 +452,7 @@ The table below benchmarks `clip-storyboard-director` across 10 architectural an
 
 ```bash
 # Clone the repository
-git clone https://github.com/ellmos-ai/clip-storyboard-director.git
+git clone https://github.com/open201miles/clip-storyboard-director.git
 cd clip-storyboard-director
 
 # Install package in editable mode with development dependencies
@@ -560,7 +560,7 @@ This project is licensed under the terms of the **MIT License**. See [LICENSE](L
 <a id="19-sister-project-ai-media-editor"></a>
 ## 19. Sister Project: `ai-media-editor`
 
-[`ai-media-editor`](https://github.com/ellmos-ai/ai-media-editor) is the **Cutter** to this
+[`ai-media-editor`](https://github.com/open201miles/ai-media-editor) is the **Cutter** to this
 tool's **Director** in the same two-agent production model (see
 [Director & Editor Duo](#director--editor-duo) above): it takes the assembled rough cut this
 project produces and finishes it (non-linear editing, color grading, transitions, audio

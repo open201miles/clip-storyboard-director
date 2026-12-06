@@ -68,7 +68,7 @@ If you discover a security vulnerability, privilege escalation flaw, or data lea
 
 - **Maintainer Contact**: `security@ellmos.ai`
 - **Umbrella Security**: `security@open-bricks.org` / `lukas@open-bricks.org` / `support@lukasgeiger.com`
-- **GitHub Security Advisory**: [Report a Vulnerability](https://github.com/ellmos-ai/clip-storyboard-director/security/advisories)
+- **GitHub Security Advisory**: [Report a Vulnerability](https://github.com/open201miles/clip-storyboard-director/security/advisories)
 
 Please provide:
 1. Clear steps to reproduce or a minimal proof-of-concept.
@@ -142,4 +142,4 @@ Bei Verdacht auf eine Sicherheitslücke oder Schwachstelle wenden Sie sich bitte
 
 - **E-Mail Maintainer**: `security@ellmos.ai`
 - **Dachorganisation**: `security@open-bricks.org` / `lukas@open-bricks.org` / `support@lukasgeiger.com`
-- **GitHub Security Advisory**: [Schwachstelle vertraulich melden](https://github.com/ellmos-ai/clip-storyboard-director/security/advisories)
+- **GitHub Security Advisory**: [Schwachstelle vertraulich melden](https://github.com/open201miles/clip-storyboard-director/security/advisories)
