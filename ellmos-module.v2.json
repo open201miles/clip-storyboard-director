@@ -47,7 +47,7 @@
   "source_of_truth": {
     "type": "git-repository",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/clip-storyboard-director.git"
+    "repository": "https://github.com/open201miles/clip-storyboard-director.git"
   },
   "adapters": [],
   "roles": [

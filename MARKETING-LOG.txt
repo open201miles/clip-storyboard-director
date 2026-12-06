@@ -119,7 +119,7 @@ Part of the ellmos-ai suite and open-bricks umbrella:
 ## 2026-09-12 — Pfad B: 16-Point Quick Navigation, Target Personas, PEP 621 URLs, Third-Party Audit & Contract Hardening (v0.1.4)
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/clip-storyboard-director (C:\_Local_DEV\repos\clip-storyboard-director)
+- Repository: open201miles/clip-storyboard-director (C:\_Local_DEV\repos\clip-storyboard-director)
 - Version: 0.1.4 (gehoben von 0.1.3)
 - Kategorie: Local-First AI Storyboard Director & Scene Continuity Orchestrator
 - Status: Clean working tree auf Branch `main`, 0 aktive Locks, >39h Cooldown seit letztem Kontakt.
@@ -149,7 +149,7 @@ Part of the ellmos-ai suite and open-bricks umbrella:
 ## 2026-09-09 — Pfad B: Discoverability, Branding, Dual Mermaid & Governance Invariants Hardening (v0.1.2)
 
 ### 1. Ausgangslage & Kriterien
-- Repository: ellmos-ai/clip-storyboard-director (C:\_Local_DEV\repos\clip-storyboard-director)
+- Repository: open201miles/clip-storyboard-director (C:\_Local_DEV\repos\clip-storyboard-director)
 - Version: 0.1.2 (gehoben von 0.1.1)
 - Kategorie: Local-First AI Storyboard Director & Scene Continuity Orchestrator
 - Initialer Status: Clean working tree auf Branch `main`, 0 aktive Locks, >24h Cooldown.
@@ -382,7 +382,7 @@ vollständig implementiert:
 
 3. PEP 621 Metadaten-Härtung (pyproject.toml):
    - Canonical `Contributing` URL unter `[project.urls]` registriert
-     (https://github.com/ellmos-ai/clip-storyboard-director/blob/main/CONTRIBUTING.md).
+     (https://github.com/open201miles/clip-storyboard-director/blob/main/CONTRIBUTING.md).
 
 4. Multi-Host Cloud-Sync & Ideapad-Abschirmung (.gitignore):
    - `.gitignore` um spezifische Lenovo Ideapad Suffixe (`*-IDEAPAD*`, `*-IDEAPAD-GEI*`,

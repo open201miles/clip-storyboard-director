@@ -7,7 +7,7 @@
 - Module status: `active`; visibility projection: `public`; release gate: `USER`.
 - Architecture: Local-First / Dual-Pane Timeline Cockpit / Edge CDP Automator / FFmpeg Assembly
 - Module Family: ellmos domain modules (`domain.media.direction`, `workflow.video.storyboard`, `workflow.media.pipeline`)
-- Repository: [ellmos-ai/clip-storyboard-director](https://github.com/ellmos-ai/clip-storyboard-director)
+- Repository: [open201miles/clip-storyboard-director](https://github.com/open201miles/clip-storyboard-director)
 
 ## System Overview
 

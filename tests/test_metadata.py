@@ -69,7 +69,7 @@ def test_readme_badges_parity():
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
     expected_badges = [
-        "https://github.com/ellmos-ai/clip-storyboard-director/actions/workflows/ci.yml/badge.svg",
+        "https://github.com/open201miles/clip-storyboard-director/actions/workflows/ci.yml/badge.svg",
         "https://img.shields.io/badge/pytest-passing",
         "https://img.shields.io/badge/python-3.10",
         "https://img.shields.io/badge/ecosystem-ellmos--ai-purple",
@@ -508,7 +508,7 @@ def test_pep621_notice_and_bugtracker_urls():
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     assert '"Bug Tracker"' in pyproject
     assert "Notice = " in pyproject or '"Notice"' in pyproject
-    assert "https://github.com/ellmos-ai/clip-storyboard-director/blob/main/NOTICE" in pyproject
+    assert "https://github.com/open201miles/clip-storyboard-director/blob/main/NOTICE" in pyproject
 
 
 def test_notice_content_and_inventory_reference():
@@ -683,7 +683,7 @@ def test_pep621_contributing_url():
     """Verify pyproject.toml defines Contributing URL under [project.urls]."""
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     assert "Contributing = " in pyproject or '"Contributing"' in pyproject
-    assert "https://github.com/ellmos-ai/clip-storyboard-director/blob/main/CONTRIBUTING.md" in pyproject
+    assert "https://github.com/open201miles/clip-storyboard-director/blob/main/CONTRIBUTING.md" in pyproject
 
 
 def test_gitignore_ideapad_guards():
