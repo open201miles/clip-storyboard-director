@@ -177,8 +177,13 @@ def test_security_policy_contract():
     assert "Deutsch" in content
     assert "48" in content
     assert "triage" in content.lower() or "5" in content
-    assert "security@ellmos.ai" in content
-    assert "security@open-bricks.org" in content
+    repo = "https://github.com/open201miles/clip-storyboard-director"
+    assert content.count(f"{repo}/security/advisories/new") == 2
+    assert content.count(f"{repo}/issues/new?title=Security%20contact%20request") == 2
+    assert "no monitored security mailbox" in content
+    assert "best-effort" in content
+    for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+        assert dead not in content
     assert "0.1.x" in content
 
 

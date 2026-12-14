@@ -66,16 +66,17 @@ The following versions of `clip-storyboard-director` currently receive security 
 
 If you discover a security vulnerability, privilege escalation flaw, or data leakage in `clip-storyboard-director`:
 
-- **Maintainer Contact**: `security@ellmos.ai`
-- **Umbrella Security**: `security@open-bricks.org` / `lukas@open-bricks.org` / `support@lukasgeiger.com`
-- **GitHub Security Advisory**: [Report a Vulnerability](https://github.com/open201miles/clip-storyboard-director/security/advisories)
+- **GitHub Security Advisory**: [Report a Vulnerability](https://github.com/open201miles/clip-storyboard-director/security/advisories/new)
+- **Fallback if that link shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/clip-storyboard-director/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+
+There is currently no monitored security mailbox; please do not report by e-mail.
 
 Please provide:
 1. Clear steps to reproduce or a minimal proof-of-concept.
 2. Operating system, Python version, and `clip-storyboard-director` version.
 3. Impact assessment and remediation suggestions if known.
 
-We acknowledge incoming vulnerability reports within **24 to 48 hours**, provide an initial triage assessment within **5 business days**, and coordinate disclosure and patch releases via GitHub Security Advisories.
+We aim to acknowledge incoming vulnerability reports within **24 to 48 hours** and to provide an initial triage assessment within **5 business days** (best-effort targets, not a contractual guarantee), and coordinate disclosure and patch releases via GitHub Security Advisories.
 
 ---
 
@@ -140,6 +141,7 @@ Folgende Versionen von `clip-storyboard-director` erhalten aktiv Sicherheits- un
 
 Bei Verdacht auf eine Sicherheitslücke oder Schwachstelle wenden Sie sich bitte an:
 
-- **E-Mail Maintainer**: `security@ellmos.ai`
-- **Dachorganisation**: `security@open-bricks.org` / `lukas@open-bricks.org` / `support@lukasgeiger.com`
-- **GitHub Security Advisory**: [Schwachstelle vertraulich melden](https://github.com/open201miles/clip-storyboard-director/security/advisories)
+- **GitHub Security Advisory**: [Schwachstelle vertraulich melden](https://github.com/open201miles/clip-storyboard-director/security/advisories/new)
+- **Ausweichweg, falls der Link kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): Eröffnen Sie eine [detailfreie Kontaktanfrage](https://github.com/open201miles/clip-storyboard-director/issues/new?title=Security%20contact%20request), die nur die Worte "Security contact request" enthält - keine Details zur Lücke, keine Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen privaten Kanal.
+
+Derzeit gibt es kein überwachtes Security-Postfach; bitte nicht per E-Mail melden. Reaktionsziele (24 bis 48 Stunden Bestätigung, 5 Werktage Triage) sind Bemühensziele, keine vertragliche Garantie.

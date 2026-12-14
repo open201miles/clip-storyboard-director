@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security contact fallback - 2026-12-14
+- `SECURITY.md` no longer names `security@ellmos.ai`, `security@open-bricks.org`, `lukas@open-bricks.org` and `support@lukasgeiger.com`, which do not accept mail. Reports go through the GitHub advisory form; if private reporting is not enabled, through a detail-free "Security contact request" issue. There is no monitored mailbox. The 24-48 hour / 5-business-day times are best-effort targets, not a contractual guarantee. `test_security_policy_contract` checks the links and the absence of the dead addresses (no new test function). README badges and SLA wording are unchanged.
+
 ### Added
 - **Dual-Pane Cockpit UI Architecture & Split-Screen Ergonomics**: Added dedicated ASCII layout architecture in Section 6 of README.md and README_de.md detailing the visual split-screen workspace (Left Pane: Storyboard Timeline & Directorial Deck; Right Pane: Generative AI Studio & CDP Bridge :9222).
 - **Single-Source Prompt Engine (prompt_builder.py) Documentation**: Comprehensive architectural documentation and contract tests for the unified prompt engine, guaranteeing zero divergence across UI previews, one-click copy, CDP automated injection, and desktop handoffs.
