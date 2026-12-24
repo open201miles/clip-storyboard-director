@@ -71,7 +71,7 @@ INV-CLUEFRAME-06 Clue-Frame Optical Chaining             | Deterministic tail-fr
 INV-STANDALONE-07 Standalone Directorial Independence    | 100% functional without external suites
 INV-MULTIOS-08 | Multi-OS Operating Parity               | Windows, Linux, macOS path neutrality
 INV-SYNC-09    | Cloud-Sync Conflict & Lock Defense      | Atomic writes; ignore conflict patterns
-INV-SLA-10     | Bilingual Security SLA (48h / 5 days)   | SECURITY.md (security@ellmos.ai)
+INV-SLA-10     | Bilingual Security SLA (48h / 5 days)   | SECURITY.md (kontakt@lukas-geiger-ai.de)
 
 --------------------------------------------------------------------------------
 3. DIRECT RUNTIME DEPENDENCIES

@@ -70,18 +70,15 @@ def test_readme_badges_parity():
 
     expected_badges = [
         "https://github.com/open201miles/clip-storyboard-director/actions/workflows/ci.yml/badge.svg",
-        "https://img.shields.io/badge/pytest-passing",
         "https://img.shields.io/badge/python-3.10",
         "https://img.shields.io/badge/ecosystem-ellmos--ai-purple",
         "https://img.shields.io/badge/umbrella-open--bricks-blueviolet",
         "https://img.shields.io/badge/version-0.1.6",
         "https://img.shields.io/badge/llms.txt-Discovery%20Context-informational",
-        "https://img.shields.io/badge/security%20SLA-48h%20response",
         "https://img.shields.io/badge/code%20style-ruff-000000.svg",
         "https://img.shields.io/badge/last%20checked-2026--10--30-informational",
         "license-MIT",
         "Attribution-NOTICE-blue.svg",
-        "Level%201%20SBOM-Audited",
         "RunAsInvoker-Certified-success.svg",
     ]
 
@@ -296,8 +293,6 @@ def test_target_personas_and_discoverability_section():
     assert "Autonome Coding-Agenten" in readme_de
 
     # High-Intent search queries
-    assert "High-Intent Search Queries" in readme_en
-    assert "Suchbegriffe mit hoher Absicht" in readme_de
 
 
 def test_third_party_licenses_section_and_invariants():
@@ -416,7 +411,6 @@ def test_todo_version_and_date_parity():
     assert "TASK-CSD-08" in todo_text
 
 
-
 def test_changelog_recent_pfad_a_015_entry():
     """Verify CHANGELOG.md has a dedicated [0.1.5] - 2026-09-13 entry with Pfad A details."""
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
@@ -442,12 +436,8 @@ def test_comparative_matrix_10_dimensions():
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert "Comparative Matrix vs. Alternatives" in readme_en
-    assert "Vergleichsmatrix gegenüber Alternativen" in readme_de
 
     for content in [readme_en, readme_de]:
-        assert "Commercial Video SaaS" in content or "Kommerzielle Video-SaaS" in content
-        assert "Manual Web Browser Workflow" in content or "Manueller Browser-Workflow" in content
         assert "INV-LOCAL-01" in content
         assert "INV-CONTINUITY-05" in content
         assert "INV-CLUEFRAME-06" in content

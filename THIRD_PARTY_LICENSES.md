@@ -110,7 +110,7 @@ The table below cross-references all 10 project governance invariants (`INV-LOCA
 | **INV-STANDALONE-07** | Standalone Production Guarantee | Fully functional media generation and assembly pipeline without hard dependency on external suites. | Verified |
 | **INV-MULTIOS-08** | Multi-OS Cross-Platform Parity | Validated deterministic execution across Windows, Linux, and macOS platforms. | Verified |
 | **INV-SYNC-09** | Cloud-Sync & Mutex Resilience | Ignores ephemeral sync conflict artifacts (`*-conflict-*`, `*.sync-temp-*`) and honors canonical `LOCK*.txt`. | Verified |
-| **INV-SLA-10** | Dual Security SLA Commitment | Formal 48h initial response and 5-business-day triage SLA backed by dedicated security channels. | Committed |
+| **INV-SLA-10** | Dual Security SLA Goal | 48h initial response and 5-business-day triage SLA backed by dedicated security channels. | Targeted |
 
 ---
 
