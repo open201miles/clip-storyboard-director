@@ -512,7 +512,7 @@ clip-director assemble --project projects/sternenseufzer
 - **Zero-Egress Guarantee**: `clip-storyboard-director` contains zero network telemetry, tracking pixels, or remote error reporting (`INV-LOCAL-01`).
 - **RunAsInvoker**: Operates strictly within standard unprivileged user permissions (`INV-UNPRIV-02`).
 - **Localhost Isolation**: Web services bind strictly to `127.0.0.1` (`INV-LOOPBACK-03`).
-- **Security SLA**: We acknowledge vulnerability reports within 48 hours and provide initial triage within 5 business days (`INV-SLA-10`). See [SECURITY.md](SECURITY.md) for reporting channels.
+- **Security SLA**: We aim to acknowledge vulnerability reports within 48 hours and provide initial triage within 5 business days (`INV-SLA-10`). See [SECURITY.md](SECURITY.md) for reporting channels.
 
 ---
 
