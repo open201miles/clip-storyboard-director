@@ -1,5 +1,9 @@
 # Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 [English](#english) | [Deutsch](#deutsch)
 
 ---
@@ -58,7 +62,7 @@ The following versions of `clip-storyboard-director` currently receive security 
    - Dedicated ignore rules filter lock files and conflict copies.
 
 10. **48h Security Response & 5-Day Triage SLA**:
-    - Incoming vulnerability reports receive formal acknowledgement within 24 to 48 hours, with triage analysis within 5 business days.
+    - Incoming vulnerability reports should receive an acknowledgement within 24 to 48 hours, with triage analysis within 5 business days.
 
 ---
 
