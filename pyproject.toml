@@ -83,7 +83,6 @@ Notice = "https://github.com/open201miles/clip-storyboard-director/blob/main/NOT
 "Third-Party Licenses (Text)" = "https://github.com/open201miles/clip-storyboard-director/blob/main/THIRD_PARTY_LICENSES.txt"
 "Level 1 SBOM" = "https://github.com/open201miles/clip-storyboard-director/blob/main/THIRD_PARTY_LICENSES.txt"
 "Plain-Text License" = "https://github.com/open201miles/clip-storyboard-director/blob/main/LICENSE"
-"Marketing-Log" = "https://github.com/open201miles/clip-storyboard-director/blob/main/MARKETING-LOG.txt"
 "LLM-Ready" = "https://github.com/open201miles/clip-storyboard-director/blob/main/llms.txt"
 
 [tool.setuptools.packages.find]

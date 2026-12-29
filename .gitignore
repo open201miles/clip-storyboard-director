@@ -132,3 +132,6 @@ dmypy.json
 .turbo/
 .nyc_output/
 .hypothesis/
+
+# Local-only working notes
+/MARKETING-LOG.txt
