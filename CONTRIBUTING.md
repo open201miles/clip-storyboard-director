@@ -16,7 +16,7 @@ Welcome! We welcome contributions to `clip-storyboard-director` (Local-first AI 
 7. **Standalone Decoupling (`INV-STANDALONE-07`)**: Operates as a completely independent CLI/GUI video director with zero mandatory dependencies on external cloud portals.
 8. **Multi-OS Parity (`INV-MULTIOS-08`)**: Full compatibility across Windows, Linux, and macOS.
 9. **Cloud-Sync & Lock Defense (`INV-SYNC-09`)**: Resilient against cloud synchronization conflicts, temporary files, and canonical multi-agent locks.
-10. **48h Security & Governance SLA (`INV-SLA-10`)**: Maintain 48h acknowledgment and 5-business-day triage commitments for security reports.
+10. **48h Security & Governance SLA (`INV-SLA-10`)**: Maintain 48h acknowledgment and 5-business-day triage goals for security reports.
 11. **Version Freeze Discipline (`T-20260920-167562623`)**: Version 0.1.6 is strictly frozen across all manifests. Do not bump the version string. Document all advancements under `## [Unreleased]` in `CHANGELOG.md`.
 12. **Clean Code & Regression Testing**: Every feature or fix must include regression tests in `tests/`. Keep test coverage at 100% pass rate.
 13. **Bilingual Parity**: Maintain synchronized structural and navigational parity across `README.md` and `README_de.md` (18-point dual anchors `sec-01` through `sec-18`).

@@ -24,7 +24,6 @@ def test_required_root_documents_exist():
         "THIRD_PARTY_LICENSES.md",
         "THIRD_PARTY_LICENSES.txt",
         "CHANGELOG.md",
-        "MARKETING-LOG.txt",
         "llms.txt",
         "pyproject.toml",
         "ellmos-module.v2.json",
@@ -70,18 +69,14 @@ def test_readme_badges_parity():
 
     expected_badges = [
         "https://github.com/open201miles/clip-storyboard-director/actions/workflows/ci.yml/badge.svg",
-        "https://img.shields.io/badge/pytest-passing",
         "https://img.shields.io/badge/python-3.10",
         "https://img.shields.io/badge/ecosystem-ellmos--ai-purple",
         "https://img.shields.io/badge/umbrella-open--bricks-blueviolet",
         "https://img.shields.io/badge/version-0.1.6",
         "https://img.shields.io/badge/llms.txt-Discovery%20Context-informational",
-        "https://img.shields.io/badge/security%20SLA-48h%20response",
         "https://img.shields.io/badge/code%20style-ruff-000000.svg",
-        "https://img.shields.io/badge/last%20checked-2026--10--30-informational",
         "license-MIT",
         "Attribution-NOTICE-blue.svg",
-        "Level%201%20SBOM-Audited",
         "RunAsInvoker-Certified-success.svg",
     ]
 
@@ -295,9 +290,6 @@ def test_target_personas_and_discoverability_section():
     assert "Content Creator & YouTuber" in readme_de
     assert "Autonome Coding-Agenten" in readme_de
 
-    # High-Intent search queries
-    assert "High-Intent Search Queries" in readme_en
-    assert "Suchbegriffe mit hoher Absicht" in readme_de
 
 
 def test_third_party_licenses_section_and_invariants():
@@ -325,11 +317,9 @@ def test_pep621_extended_project_urls():
     assert '"Third-Party Licenses (Text)"' in pyproject
     assert '"Level 1 SBOM"' in pyproject
     assert '"Plain-Text License"' in pyproject
-    assert '"Marketing-Log"' in pyproject
     assert '"LLM-Ready"' in pyproject
     assert "THIRD_PARTY_LICENSES.md" in pyproject
     assert "THIRD_PARTY_LICENSES.txt" in pyproject
-    assert "MARKETING-LOG.txt" in pyproject
     assert "llms.txt" in pyproject
 
 
@@ -346,25 +336,6 @@ def test_third_party_licenses_file_contract():
     assert "INV-LOOPBACK-03" in licenses_doc
     assert "INV-SLA-10" in licenses_doc
     assert "RunAsInvoker" in licenses_doc
-
-
-def test_marketing_log_contract():
-    """Verify local MARKETING-LOG.txt contains personas, matrices, invariants, and latest audits."""
-    marketing_log = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
-    assert "TARGET PERSONAS & AUDIENCE PROFILES" in marketing_log
-    assert "HIGH-INTENT SEARCH QUERIES" in marketing_log
-    assert "5-WAY COMPETITIVE DIFFERENTIATION MATRIX" in marketing_log
-    assert "GOVERNANCE & RUNTIME INVARIANTS" in marketing_log
-    assert "SIBLING ECOSYSTEM & PARTNER MATRIX" in marketing_log
-    assert "2026-09-12 — Pfad B" in marketing_log
-    assert "2026-09-13 — Pfad A" in marketing_log
-    assert "2026-09-20 — Pfad B" in marketing_log
-    assert "2026-09-24 — Pfad A" in marketing_log
-    assert "2026-09-29 — Pfad B" in marketing_log
-    assert "2026-10-01 — Pfad A" in marketing_log
-    assert "2026-10-30 — Pfad B" in marketing_log
-    assert "INV-LOCAL-01" in marketing_log
-    assert "INV-SLA-10" in marketing_log
 
 
 def test_pep561_typing_marker_and_package_data_contract():
@@ -416,7 +387,6 @@ def test_todo_version_and_date_parity():
     assert "TASK-CSD-08" in todo_text
 
 
-
 def test_changelog_recent_pfad_a_015_entry():
     """Verify CHANGELOG.md has a dedicated [0.1.5] - 2026-09-13 entry with Pfad A details."""
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
@@ -442,12 +412,8 @@ def test_comparative_matrix_10_dimensions():
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert "Comparative Matrix vs. Alternatives" in readme_en
-    assert "Vergleichsmatrix gegenüber Alternativen" in readme_de
 
     for content in [readme_en, readme_de]:
-        assert "Commercial Video SaaS" in content or "Kommerzielle Video-SaaS" in content
-        assert "Manual Web Browser Workflow" in content or "Manueller Browser-Workflow" in content
         assert "INV-LOCAL-01" in content
         assert "INV-CONTINUITY-05" in content
         assert "INV-CLUEFRAME-06" in content
@@ -706,15 +672,6 @@ def test_sbom_plaintext_recency_stand_2026_10_01():
     assert "Audit Date:** 2026-10-01" in md_content
 
 
-def test_marketing_log_pfad_a_section_10():
-    """Verify MARKETING-LOG.txt contains Section 10 for Pfad A (2026-10-01)."""
-    marketing_log = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
-    assert "10. REPOSITORY-HYGIENE- & LIFECYCLE-AUDIT (2026-10-01 — Pfad A v0.1.6)" in marketing_log
-    assert "auto-assign.yml" in marketing_log
-    assert "label-sync.yml" in marketing_log
-    assert "CONTRIBUTING.md" in marketing_log
-
-
 def test_single_source_prompt_builder_architecture():
     """Verify both READMEs document prompt_builder.py and the single-source prompt engine."""
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -725,11 +682,3 @@ def test_single_source_prompt_builder_architecture():
     assert "Single-Source Prompt-Engine" in readme_de
     assert "Cockpit Split-View Layout" in readme_en
     assert "Cockpit-Split-View-Layout" in readme_de
-
-
-def test_marketing_log_pfad_b_section_11():
-    """Verify MARKETING-LOG.txt contains Section 11 for Pfad B (2026-10-30)."""
-    marketing_log = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
-    assert "11. MARKETING-, COCKPIT-UI- & PROMPT-ENGINE-AUDIT (2026-10-30 — Pfad B v0.1.6)" in marketing_log
-    assert "Dual-Pane Cockpit UI Visual Layout" in marketing_log
-    assert "Single-Source Prompt-Engine (prompt_builder.py)" in marketing_log
